@@ -3,9 +3,9 @@
 
 ## 1.安装lazysizes：
 
-npm install lazysizes --save //npm安装
-bower install lazysizes --save //bower安装
-或者可以直接下载lazysizes.min.js脚本并在您的网页中添加，如下：
+**npm install lazysizes --save //npm安装**
+**bower install lazysizes --save //bower安装**
+**或者可以直接下载lazysizes.min.js脚本并在您的网页中添加，如下：**
 
 < script  src="lazysizes.min.js"  async=""></ script >
 
@@ -15,11 +15,10 @@ bower install lazysizes --save //bower安装
 lazysizes不需要任何JS配置，只需要在img标签中添加class="lazyload"就可以了，目前lazysizes支持四种懒加载方式，如下。
 
 * 无响应默认加载：
-
 <img data-src="img.jpg" class="lazyload"  width="500" height="500"/>
 
-* 从模糊到清晰的加载：
 
+* 从模糊到清晰的加载：
 <img src="vague.jpg" data-src="clear.jpg" class="lazyload" width="500" height="500"/>
 
 
@@ -37,6 +36,7 @@ class=”lazyload”
 allowfullscreen=””
 data-src=”//”>
 </iframe>
+
 
 ## 总结：
 
