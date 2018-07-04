@@ -18,14 +18,12 @@ lazysizes不需要任何JS配置，只需要在img标签中添加class="lazyload
 
 <img data-src="img.jpg" class="lazyload"  width="500" height="500"/>
 
-
 * 从模糊到清晰的加载：
 
 <img src="vague.jpg" data-src="clear.jpg" class="lazyload" width="500" height="500"/>
 
 
 * 响应式加载：
-
 <img
 data-sizes=”auto”
 data-src=”image2.jpg”
@@ -33,15 +31,12 @@ data-srcset=”image1.jpg 300w,
 image2.jpg 600w,
 image3.jpg 900w” class=”lazyload” />
 
-
 ## 4、iframe的方式：
-
 <iframe frameborder=”0″
 class=”lazyload”
 allowfullscreen=””
 data-src=”//”>
 </iframe>
-
 
 ## 总结：
 
