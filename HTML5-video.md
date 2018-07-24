@@ -1,5 +1,18 @@
 当我们使用video标签的时候，有时候因为更多的需要，我们要自己自定义控制栏，而进入和退出全屏也是其中的一部分
 不同的浏览器有不同的实现方法
+
+### 关于video标签
+* poster="loadbg.jpg"　视频封面
+* preload="auto"
+* x-webkit-airplay="allow"
+* x5-video-player-type="h5"　启用H5播放器,是wechat安卓版特性
+* x5-video-player-fullscreen="true"　全屏设置，设置为 true 是防止横屏
+* x5-video-orientation="portraint"　播放器支付的方向，landscape横屏，portraint竖屏，默认值为竖屏
+* webkit-playsinline="true"　这个属性是ios 10中设置可以让视频在小窗内播放，也就是不是全屏播放
+* playsinline="true"　IOS微信浏览器支持小窗内播放
+
+可是经测试 x5-video-orientation="landscape" 在ios上并不起作用，依然无法横屏播放，Android上正常
+
 // Webkit
 * element.webkitRequestFullScreen();//进入全屏
 * document.webkitCancelFullScreen();//退出全屏
